@@ -1,0 +1,37 @@
+id,date,start_time,end_time,field,venue_id,division_id,age_group,gender,home,away
+j001,2025-12-13,14:00,14:50,F1,maples_crossing,u10_boys,U10,Boys,Cocheco,Free Agent
+j002,2025-12-13,15:00,15:50,F1,maples_crossing,u10_boys,U10,Boys,Marshwood,Noble
+j003,2025-12-13,14:00,14:50,F2,maples_crossing,u10_girls,U10,Girls,Cocheco,Free Agent
+j004,2025-12-13,15:00,15:50,F2,maples_crossing,u10_girls,U10,Girls,Marshwood,Noble
+j005,2025-12-13,14:00,14:50,F3,maples_crossing,u12_boys,U12,Boys,Cocheco,Free Agent
+j006,2025-12-13,15:00,15:50,F3,maples_crossing,u12_boys,U12,Boys,Marshwood,Noble
+j007,2025-12-13,14:00,14:50,F4,maples_crossing,u12_girls,U12,Girls,Cocheco,Free Agent
+j008,2025-12-13,15:00,15:50,F4,maples_crossing,u12_girls,U12,Girls,Marshwood,Noble
+j009,2025-12-13,14:00,14:50,U14-A,maples_crossing,u14_boys,U14,Boys,Cocheco,Free Agent
+j010,2025-12-13,14:00,14:50,U14-A,maples_crossing,u14_boys,U14,Boys,Marshwood,Noble
+j011,2025-12-13,14:00,14:50,U14-B,maples_crossing,u14_girls,U14,Girls,Cocheco,Free Agent
+j012,2025-12-13,14:00,14:50,U14-B,maples_crossing,u14_girls,U14,Girls,Marshwood,Noble
+j013,2025-12-13,16:00,16:50,F1,maples_crossing,u10_boys,U10,Boys,Cocheco,Noble
+j014,2025-12-13,17:00,17:50,F1,maples_crossing,u10_boys,U10,Boys,Free Agent,Marshwood
+j015,2025-12-13,16:00,16:50,F2,maples_crossing,u10_girls,U10,Girls,Cocheco,Noble
+j016,2025-12-13,17:00,17:50,F2,maples_crossing,u10_girls,U10,Girls,Free Agent,Marshwood
+j017,2025-12-13,16:00,16:50,F3,maples_crossing,u12_boys,U12,Boys,Cocheco,Noble
+j018,2025-12-13,17:00,17:50,F3,maples_crossing,u12_boys,U12,Boys,Free Agent,Marshwood
+j019,2025-12-13,16:00,16:50,F4,maples_crossing,u12_girls,U12,Girls,Cocheco,Noble
+j020,2025-12-13,17:00,17:50,F4,maples_crossing,u12_girls,U12,Girls,Free Agent,Marshwood
+j021,2025-12-13,16:00,16:50,U14-A,maples_crossing,u14_boys,U14,Boys,Cocheco,Noble
+j022,2025-12-13,16:00,16:50,U14-A,maples_crossing,u14_boys,U14,Boys,Free Agent,Marshwood
+j023,2025-12-13,16:00,16:50,U14-B,maples_crossing,u14_girls,U14,Girls,Cocheco,Noble
+j024,2025-12-13,16:00,16:50,U14-B,maples_crossing,u14_girls,U14,Girls,Free Agent,Marshwood
+j025,2025-12-13,18:00,18:50,F1,maples_crossing,u10_boys,U10,Boys,Cocheco,Marshwood
+j026,2025-12-13,19:00,19:50,F1,maples_crossing,u10_boys,U10,Boys,Noble,Free Agent
+j027,2025-12-13,18:00,18:50,F2,maples_crossing,u10_girls,U10,Girls,Cocheco,Marshwood
+j028,2025-12-13,19:00,19:50,F2,maples_crossing,u10_girls,U10,Girls,Noble,Free Agent
+j029,2025-12-13,18:00,18:50,F3,maples_crossing,u12_boys,U12,Boys,Cocheco,Marshwood
+j030,2025-12-13,19:00,19:50,F3,maples_crossing,u12_boys,U12,Boys,Noble,Free Agent
+j031,2025-12-13,18:00,18:50,F4,maples_crossing,u12_girls,U12,Girls,Cocheco,Marshwood
+j032,2025-12-13,19:00,19:50,F4,maples_crossing,u12_girls,U12,Girls,Noble,Free Agent
+j033,2025-12-13,18:00,18:50,U14-A,maples_crossing,u14_boys,U14,Boys,Cocheco,Marshwood
+j034,2025-12-13,18:00,18:50,U14-A,maples_crossing,u14_boys,U14,Boys,Noble,Free Agent
+j035,2025-12-13,18:00,18:50,U14-B,maples_crossing,u14_girls,U14,Girls,Cocheco,Marshwood
+j036,2025-12-13,18:00,18:50,U14-B,maples_crossing,u14_girls,U14,Girls,Noble,Free Agent

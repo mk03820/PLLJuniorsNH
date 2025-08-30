@@ -1,0 +1,73 @@
+id,date,start_time,end_time,field,venue_id,division_id,age_group,gender,home,away
+g001,2025-11-01,09:00,09:50,K1,kickoff_field,u10_boys,U10,Boys,Cocheco,Free Agent
+g002,2025-11-01,10:00,10:50,K1,kickoff_field,u10_boys,U10,Boys,Marshwood,Noble
+g003,2025-11-01,11:00,11:50,K1,kickoff_field,u10_boys,U10,Boys,Cocheco,Marshwood
+g004,2025-11-01,12:00,12:50,K1,kickoff_field,u10_boys,U10,Boys,Noble,Free Agent
+g005,2025-11-01,09:00,09:50,K2,kickoff_field,u10_girls,U10,Girls,Cocheco,Free Agent
+g006,2025-11-01,10:00,10:50,K2,kickoff_field,u10_girls,U10,Girls,Marshwood,Noble
+g007,2025-11-01,11:00,11:50,K2,kickoff_field,u10_girls,U10,Girls,Cocheco,Marshwood
+g008,2025-11-01,12:00,12:50,K2,kickoff_field,u10_girls,U10,Girls,Noble,Free Agent
+g009,2025-11-01,09:00,09:50,K3,kickoff_field,u12_boys,U12,Boys,Cocheco,Free Agent
+g010,2025-11-01,10:00,10:50,K3,kickoff_field,u12_boys,U12,Boys,Marshwood,Noble
+g011,2025-11-01,11:00,11:50,K3,kickoff_field,u12_boys,U12,Boys,Cocheco,Marshwood
+g012,2025-11-01,12:00,12:50,K3,kickoff_field,u12_boys,U12,Boys,Noble,Free Agent
+g013,2025-11-01,09:00,09:50,K4,kickoff_field,u12_girls,U12,Girls,Cocheco,Free Agent
+g014,2025-11-01,10:00,10:50,K4,kickoff_field,u12_girls,U12,Girls,Marshwood,Noble
+g015,2025-11-01,11:00,11:50,K4,kickoff_field,u12_girls,U12,Girls,Cocheco,Marshwood
+g016,2025-11-01,12:00,12:50,K4,kickoff_field,u12_girls,U12,Girls,Noble,Free Agent
+g017,2025-11-01,09:00,09:50,K5,kickoff_field,u14_boys,U14,Boys,Cocheco,Free Agent
+g018,2025-11-01,10:00,10:50,K5,kickoff_field,u14_boys,U14,Boys,Marshwood,Noble
+g019,2025-11-01,11:00,11:50,K5,kickoff_field,u14_boys,U14,Boys,Cocheco,Marshwood
+g020,2025-11-01,12:00,12:50,K5,kickoff_field,u14_boys,U14,Boys,Cocheco,Noble
+g021,2025-11-01,09:00,09:50,K6,kickoff_field,u14_girls,U14,Girls,Cocheco,Free Agent
+g022,2025-11-01,10:00,10:50,K6,kickoff_field,u14_girls,U14,Girls,Marshwood,Noble
+g023,2025-11-01,11:00,11:50,K6,kickoff_field,u14_girls,U14,Girls,Cocheco,Marshwood
+g024,2025-11-01,12:00,12:50,K6,kickoff_field,u14_girls,U14,Girls,Noble,Free Agent
+g025,2025-11-05,17:00,18:00,F1,st_thomas,u10_boys,U10,Boys,Cocheco,Marshwood
+g026,2025-11-06,17:00,18:00,F1,st_thomas,u10_boys,U10,Boys,Noble,Free Agent
+g027,2025-11-05,17:00,18:00,F2,st_thomas,u10_girls,U10,Girls,Cocheco,Marshwood
+g028,2025-11-06,17:00,18:00,F2,st_thomas,u10_girls,U10,Girls,Noble,Free Agent
+g029,2025-11-05,18:10,19:10,F1,st_thomas,u12_boys,U12,Boys,Cocheco,Marshwood
+g030,2025-11-06,18:10,19:10,F1,st_thomas,u12_boys,U12,Boys,Noble,Free Agent
+g031,2025-11-05,19:20,20:20,F1,st_thomas,u12_girls,U12,Girls,Cocheco,Marshwood
+g032,2025-11-06,19:20,20:20,F1,st_thomas,u12_girls,U12,Girls,Noble,Free Agent
+g033,2025-11-05,18:10,19:10,F2,st_thomas,u14_boys,U14,Boys,Cocheco,Marshwood
+g034,2025-11-06,18:10,19:10,F2,st_thomas,u14_boys,U14,Boys,Noble,Free Agent
+g035,2025-11-05,19:20,20:20,F2,st_thomas,u14_girls,U14,Girls,Cocheco,Marshwood
+g036,2025-11-06,19:20,20:20,F2,st_thomas,u14_girls,U14,Girls,Noble,Free Agent
+g037,2025-11-12,17:00,18:00,F1,st_thomas,u10_boys,U10,Boys,Cocheco,Free Agent
+g038,2025-11-13,17:00,18:00,F1,st_thomas,u10_boys,U10,Boys,Marshwood,Noble
+g039,2025-11-12,17:00,18:00,F2,st_thomas,u10_girls,U10,Girls,Cocheco,Free Agent
+g040,2025-11-13,17:00,18:00,F2,st_thomas,u10_girls,U10,Girls,Marshwood,Noble
+g041,2025-11-12,18:10,19:10,F1,st_thomas,u12_boys,U12,Boys,Cocheco,Free Agent
+g042,2025-11-13,18:10,19:10,F1,st_thomas,u12_boys,U12,Boys,Marshwood,Noble
+g043,2025-11-12,19:20,20:20,F1,st_thomas,u12_girls,U12,Girls,Cocheco,Free Agent
+g044,2025-11-13,19:20,20:20,F1,st_thomas,u12_girls,U12,Girls,Marshwood,Noble
+g045,2025-11-12,18:10,19:10,F2,st_thomas,u14_boys,U14,Boys,Cocheco,Free Agent
+g046,2025-11-13,18:10,19:10,F2,st_thomas,u14_boys,U14,Boys,Marshwood,Noble
+g047,2025-11-12,19:20,20:20,F2,st_thomas,u14_girls,U14,Girls,Cocheco,Free Agent
+g048,2025-11-13,19:20,20:20,F2,st_thomas,u14_girls,U14,Girls,Marshwood,Noble
+g049,2025-11-19,17:00,18:00,F1,st_thomas,u10_boys,U10,Boys,Cocheco,Noble
+g050,2025-11-20,17:00,18:00,F1,st_thomas,u10_boys,U10,Boys,Free Agent,Marshwood
+g051,2025-11-19,17:00,18:00,F2,st_thomas,u10_girls,U10,Girls,Cocheco,Noble
+g052,2025-11-20,17:00,18:00,F2,st_thomas,u10_girls,U10,Girls,Free Agent,Marshwood
+g053,2025-11-19,18:10,19:10,F1,st_thomas,u12_boys,U12,Boys,Cocheco,Noble
+g054,2025-11-20,18:10,19:10,F1,st_thomas,u12_boys,U12,Boys,Free Agent,Marshwood
+g055,2025-11-19,19:20,20:20,F1,st_thomas,u12_girls,U12,Girls,Cocheco,Noble
+g056,2025-11-20,19:20,20:20,F1,st_thomas,u12_girls,U12,Girls,Free Agent,Marshwood
+g057,2025-11-19,18:10,19:10,F2,st_thomas,u14_boys,U14,Boys,Cocheco,Noble
+g058,2025-11-20,18:10,19:10,F2,st_thomas,u14_boys,U14,Boys,Free Agent,Marshwood
+g059,2025-11-19,19:20,20:20,F2,st_thomas,u14_girls,U14,Girls,Cocheco,Noble
+g060,2025-11-20,19:20,20:20,F2,st_thomas,u14_girls,U14,Girls,Free Agent,Marshwood
+g061,2025-12-03,17:00,18:00,F1,st_thomas,u10_boys,U10,Boys,Cocheco,Marshwood
+g062,2025-12-04,17:00,18:00,F1,st_thomas,u10_boys,U10,Boys,Noble,Free Agent
+g063,2025-12-03,17:00,18:00,F2,st_thomas,u10_girls,U10,Girls,Cocheco,Marshwood
+g064,2025-12-04,17:00,18:00,F2,st_thomas,u10_girls,U10,Girls,Noble,Free Agent
+g065,2025-12-03,18:10,19:10,F1,st_thomas,u12_boys,U12,Boys,Cocheco,Marshwood
+g066,2025-12-04,18:10,19:10,F1,st_thomas,u12_boys,U12,Boys,Noble,Free Agent
+g067,2025-12-03,19:20,20:20,F1,st_thomas,u12_girls,U12,Girls,Cocheco,Marshwood
+g068,2025-12-04,19:20,20:20,F1,st_thomas,u12_girls,U12,Girls,Noble,Free Agent
+g069,2025-12-03,18:10,19:10,F2,st_thomas,u14_boys,U14,Boys,Cocheco,Marshwood
+g070,2025-12-04,18:10,19:10,F2,st_thomas,u14_boys,U14,Boys,Noble,Free Agent
+g071,2025-12-03,19:20,20:20,F2,st_thomas,u14_girls,U14,Girls,Cocheco,Marshwood
+g072,2025-12-04,19:20,20:20,F2,st_thomas,u14_girls,U14,Girls,Noble,Free Agent
